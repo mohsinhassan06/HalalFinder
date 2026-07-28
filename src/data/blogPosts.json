@@ -1,0 +1,80 @@
+[
+  {
+    "id": "b001",
+    "title": "Top 10 Halal Restaurants in Istanbul You Must Try",
+    "category": "Top Lists",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "author": "Aisha Rahman",
+    "date": "18 May 2024",
+    "readTime": "5 min read",
+    "image": "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=600",
+    "excerpt": "Istanbul is a paradise for halal food lovers. From grand historic restaurants near the Blue Mosque to modern fusion spots in Beyoğlu, here are our top picks.",
+    "tags": ["Istanbul", "Turkey", "Top List"]
+  },
+  {
+    "id": "b002",
+    "title": "Halal Food Guide: How to Eat in Paris",
+    "category": "Travel Tips",
+    "city": "Paris",
+    "country": "France",
+    "author": "Yusuf Demir",
+    "date": "8 May 2024",
+    "readTime": "7 min read",
+    "image": "https://images.unsplash.com/photo-1431274172761-fcdab704463f?w=600",
+    "excerpt": "Finding certified halal food in Paris is easier than you think. Discover the best neighbourhoods, apps to use, and hidden gems across the city.",
+    "tags": ["Paris", "France", "Travel Guide"]
+  },
+  {
+    "id": "b003",
+    "title": "Best Halal Street Food in London",
+    "category": "Guides",
+    "city": "London",
+    "country": "United Kingdom",
+    "author": "Maryam Al-Hassan",
+    "date": "2 May 2024",
+    "readTime": "6 min read",
+    "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600",
+    "excerpt": "From Edgware Road to Brick Lane, London is bursting with incredible halal street food. Our guide covers the must-try spots and how to verify certification.",
+    "tags": ["London", "UK", "Street Food"]
+  },
+  {
+    "id": "b004",
+    "title": "Halal Dining in Berlin: A Complete Guide",
+    "category": "Guides",
+    "city": "Berlin",
+    "country": "Germany",
+    "author": "Hamza Koç",
+    "date": "25 Apr 2024",
+    "readTime": "8 min read",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=600",
+    "excerpt": "Berlin has one of Europe's largest Muslim communities, meaning halal food is plentiful. Here's your comprehensive guide to halal dining in Germany's capital.",
+    "tags": ["Berlin", "Germany", "Guide"]
+  },
+  {
+    "id": "b005",
+    "title": "Halal Certification Explained: What to Look For",
+    "category": "Tips",
+    "city": null,
+    "country": null,
+    "author": "Dr. Fatima Malik",
+    "date": "15 Apr 2024",
+    "readTime": "10 min read",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600",
+    "excerpt": "Understanding halal certification can be confusing. We break down the main certification bodies, what their logos mean, and how to verify authenticity.",
+    "tags": ["Halal Certification", "Tips", "Education"]
+  },
+  {
+    "id": "b006",
+    "title": "Top Halal Destinations in Europe for Muslim Travellers",
+    "category": "Destinations",
+    "city": null,
+    "country": "Europe",
+    "author": "Bilal Ahmad",
+    "date": "5 Apr 2024",
+    "readTime": "9 min read",
+    "image": "https://images.unsplash.com/photo-1504019347908-b45f9b0b8dd5?w=600",
+    "excerpt": "Planning a European trip? These cities are the most Muslim-friendly destinations with the widest selection of certified halal restaurants.",
+    "tags": ["Europe", "Travel", "Destinations"]
+  }
+]

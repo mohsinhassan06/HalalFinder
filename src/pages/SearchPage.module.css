@@ -1,0 +1,137 @@
+.page { background: var(--gray-7); min-height: 100vh; }
+
+/* Search Header */
+.searchHeader {
+  background: white;
+  border-bottom: 1px solid var(--gray-6);
+  padding: 16px 0;
+  position: sticky; top: var(--nav-height); z-index: 50;
+  box-shadow: var(--shadow-sm);
+}
+.searchBar {
+  display: flex; align-items: center; gap: 0;
+  background: var(--gray-7); border-radius: var(--radius-full);
+  padding: 6px 6px 6px 10px; max-width: 700px;
+  border: 1.5px solid var(--gray-5);
+}
+.searchBar:focus-within { border-color: var(--primary); }
+.searchField { display: flex; align-items: center; gap: 8px; flex: 1; color: var(--gray-3); padding: 4px 12px; }
+.searchInput { border: none; background: transparent; outline: none; font-size: 0.9rem; color: var(--dark); width: 100%; }
+.searchDivider { width: 1px; height: 24px; background: var(--gray-5); flex-shrink: 0; }
+
+/* Layout */
+.layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  padding: 24px 0 48px;
+  align-items: start;
+}
+
+/* Sidebar */
+.sidebar {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  position: sticky; top: calc(var(--nav-height) + 80px);
+}
+.filterHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.filterHeader h3 { font-size: 1rem; }
+.clearBtn { font-size: 0.8rem; color: var(--primary); font-weight: 600; }
+.filterGroup { margin-bottom: 20px; }
+.filterLabel { display: block; font-size: 0.82rem; font-weight: 700; color: var(--dark); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.04em; }
+.checkLabel { display: flex; align-items: center; gap: 8px; font-size: 0.875rem; color: var(--gray-2); margin-bottom: 8px; cursor: pointer; }
+.checkbox { accent-color: var(--primary); width: 15px; height: 15px; }
+.priceRow { display: flex; gap: 6px; }
+.priceBtn { padding: 6px 14px; border-radius: var(--radius-full); border: 1.5px solid var(--gray-5); background: white; font-size: 0.82rem; font-weight: 600; color: var(--gray-2); cursor: pointer; transition: var(--transition); }
+.priceBtnActive { border-color: var(--primary); background: var(--primary-glow); color: var(--primary); }
+.rangeInput { width: 100%; accent-color: var(--primary); margin-bottom: 8px; }
+.ratingRow { display: flex; gap: 4px; flex-wrap: wrap; }
+.ratingBtn { padding: 4px 10px; border-radius: var(--radius-full); border: 1.5px solid var(--gray-5); background: white; font-size: 0.75rem; font-weight: 600; color: var(--gray-2); cursor: pointer; transition: var(--transition); }
+.ratingBtnActive { border-color: var(--primary); background: var(--primary-glow); color: var(--primary); }
+
+/* Results */
+.results {}
+.toolbar {
+  display: flex; align-items: center; justify-content: space-between;
+  background: white; border-radius: var(--radius-lg);
+  padding: 14px 20px; margin-bottom: 16px;
+  box-shadow: var(--shadow-sm);
+}
+.resultsCount { font-size: 0.9rem; color: var(--gray-2); }
+.resultsCount strong { color: var(--dark); }
+.toolbarRight { display: flex; align-items: center; gap: 12px; }
+.sortSelect { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--gray-3); }
+.select { border: 1.5px solid var(--gray-5); border-radius: var(--radius); padding: 6px 10px; font-size: 0.85rem; outline: none; }
+.viewToggle { display: flex; border: 1.5px solid var(--gray-5); border-radius: var(--radius); overflow: hidden; }
+.viewBtn { padding: 6px 10px; color: var(--gray-3); transition: var(--transition); }
+.viewBtnActive { background: var(--primary); color: white; }
+.filterToggle { display: none; }
+
+/* Cards */
+.cardList { display: flex; flex-direction: column; gap: 16px; }
+.restaurantCard {
+  background: white; border-radius: var(--radius-lg);
+  overflow: hidden; box-shadow: var(--shadow-sm);
+  display: flex; gap: 0; cursor: pointer;
+  transition: var(--transition);
+  border: 1.5px solid transparent;
+}
+.restaurantCard:hover { box-shadow: var(--shadow-md); border-color: var(--primary-glow); transform: translateY(-2px); }
+.cardImgWrap { position: relative; width: 240px; flex-shrink: 0; overflow: hidden; }
+.cardImg { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+.restaurantCard:hover .cardImg { transform: scale(1.06); }
+.saveBtn {
+  position: absolute; top: 12px; right: 12px;
+  width: 32px; height: 32px;
+  background: rgba(255,255,255,0.9); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gray-3); transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+.saveBtn:hover { color: #e53935; transform: scale(1.1); }
+.saveBtnActive { color: #e53935 !important; background: white !important; }
+.awardBadge {
+  position: absolute; bottom: 12px; left: 12px;
+  background: var(--accent); color: var(--dark);
+  padding: 2px 8px; border-radius: var(--radius-full);
+  font-size: 0.72rem; font-weight: 700;
+}
+.cardBody { flex: 1; padding: 20px 24px; display: flex; flex-direction: column; justify-content: space-between; }
+.cardTop { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+.cardNameRow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+.cardName { font-size: 1.1rem; font-weight: 700; color: var(--dark); }
+.cardMeta { display: flex; align-items: center; gap: 4px; font-size: 0.8rem; color: var(--gray-3); }
+.cardRating { text-align: right; flex-shrink: 0; }
+.ratingNum { font-family: var(--font-display); font-size: 1.4rem; font-weight: 900; color: var(--dark); line-height: 1; margin-bottom: 4px; }
+.ratingCount { font-size: 0.75rem; color: var(--gray-3); }
+.cardMiddle { margin-bottom: 12px; }
+.cardCuisines { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+.cardFeatures { display: flex; gap: 6px; flex-wrap: wrap; }
+.cardBottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.cardInfo { display: flex; align-items: center; gap: 10px; }
+.openBadge { font-size: 0.8rem; font-weight: 600; color: var(--primary); }
+.hours { font-size: 0.8rem; color: var(--gray-3); }
+.cardPrice { display: flex; align-items: center; gap: 12px; }
+.priceRange { font-size: 0.9rem; font-weight: 700; color: var(--dark); }
+
+/* Empty */
+.empty { text-align: center; padding: 80px 24px; background: white; border-radius: var(--radius-lg); }
+.empty svg { color: var(--gray-4); margin: 0 auto 16px; }
+.empty h3 { margin-bottom: 8px; }
+
+@media (max-width: 1024px) {
+  .layout { grid-template-columns: 1fr; }
+  .sidebar { position: static; }
+  .filterToggle { display: flex; }
+}
+@media (max-width: 768px) {
+  .cardImgWrap { width: 140px; }
+  .cardBody { padding: 14px; }
+  .cardNameRow { flex-direction: column; align-items: flex-start; gap: 4px; }
+}
+@media (max-width: 580px) {
+  .restaurantCard { flex-direction: column; }
+  .cardImgWrap { width: 100%; height: 180px; }
+}
