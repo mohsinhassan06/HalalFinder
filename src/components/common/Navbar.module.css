@@ -45,14 +45,14 @@
 /* Nav scrolled — text stays dark */
 .navScrolled .logoMain { color: var(--dark); }
 
-/* Transparent nav on home — white text */
-.nav:not(.navScrolled) .logoMain { color: white; }
-.nav:not(.navScrolled) .logoAccent { color: var(--accent); }
-.nav:not(.navScrolled) .link { color: rgba(255,255,255,0.9); }
-.nav:not(.navScrolled) .link:hover { color: white; }
-.nav:not(.navScrolled) .iconBtn { color: rgba(255,255,255,0.9); }
-.nav:not(.navScrolled) .userBtn { color: rgba(255,255,255,0.9); }
-.nav:not(.navScrolled) .userName { color: rgba(255,255,255,0.9); }
+/* Transparent nav on home — white text removed so it's always visible */
+.nav:not(.navScrolled) .logoMain { color: var(--dark); }
+.nav:not(.navScrolled) .logoAccent { color: var(--primary); }
+.nav:not(.navScrolled) .link { color: var(--gray-2); }
+.nav:not(.navScrolled) .link:hover { color: var(--dark); }
+.nav:not(.navScrolled) .iconBtn { color: var(--gray-2); }
+.nav:not(.navScrolled) .userBtn { color: var(--dark); }
+.nav:not(.navScrolled) .userName { color: var(--dark); }
 
 /* Desktop Links */
 .links {
